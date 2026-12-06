@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cheerful & colorful (default = Persian) -->
+    <color name="bg">#FFF6E9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#40342B</color>
+    <color name="textSecondary">#8A7A6B</color>
+    <color name="accent">#FF8A3D</color>
+    <color name="accentDark">#E96F1C</color>
+    <color name="blue">#4FB0FF</color>
+    <color name="green">#7BC96F</color>
+    <color name="cardColoring">#FFE3CF</color>
+    <color name="cardCamera">#D9EEFF</color>
+    <color name="cardWorks">#DFF3D8</color>
+    <color name="chipStroke">#E5D8C8</color>
+    <color name="white">#FFFFFF</color>
+</resources>
